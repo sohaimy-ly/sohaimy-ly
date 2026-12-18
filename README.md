@@ -42,8 +42,6 @@ I'm exploring these areas to expand my technical knowledge and complement my cur
 
 ### Booki
 
-### Booki
-
 A full stack digital bookshelf application that allows users to discover books, manage their personal library and track their reading progress.
 
 [View Repository](https://github.com/sohaimy-ly/Booki)
