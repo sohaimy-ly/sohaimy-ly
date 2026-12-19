@@ -1,4 +1,3 @@
-
 # Hi, I'm Sohaimy 👋
 
 **Full Stack Developer | Wellington, New Zealand**
@@ -15,7 +14,9 @@ I love programming, understanding how things work and bringing my ideas to life.
 
 ## What I'm Currently Working On
 
-- **Mediminder (In Progress)** — I'm currently developing Mediminder, a personal project aimed at making medication management easier. The idea is to help users organise their medications, keep track of their supply and receive reminders when it's time to take them.
+**Remri (In Progress)**
+
+I'm currently developing Remri, a mobile application aimed at making medication management easier. The idea is to help users organise their medications, keep track of their supply and receive reminders when it's time to take them.
 
 Through this project, I hope to further develop my technical skills while building something that solves a real world problem and makes a positive difference in people's everyday lives.
 
@@ -24,8 +25,10 @@ Through this project, I hope to further develop my technical skills while buildi
 - Python
 - Advanced SQL
 - Data Engineering
+- React Native
+- Mobile Application Development
 
-I'm exploring these areas to expand my technical knowledge and complement my current role at ACC.
+I'm exploring these areas to expand my technical knowledge, complement my current role at ACC and further develop my software engineering skills.
 
 ## Languages and Technologies
 
@@ -46,9 +49,13 @@ A full stack digital bookshelf application that allows users to discover books, 
 
 [View Repository](https://github.com/sohaimy-ly/Booki)
 
-### Mediminder
+### Remri (In Progress)
 
-A medication management and reminder application currently in development.
+A mobile medication management and reminder application designed to simplify everyday medication routines.
+
+**Planned technology stack:** React Native, Expo, TypeScript, Node.js, Express, PostgreSQL and Supabase Auth.
+
+[View Repository](https://github.com/sohaimy-ly/remri)
 
 ## Outside of Programming
 
